@@ -1,0 +1,399 @@
+/* Reset and General Layout */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px; /* Styled perfectly for mobile view layout based on image */
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Typography styles */
+h1 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: #111111;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Hero Section */
+.hero {
+    padding: 40px 0;
+    text-align: left;
+}
+
+.hero p {
+    font-size: 15px;
+    color: #555555;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    flex: 1;
+}
+
+.btn-dark {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.btn-outline {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #e0e0e0;
+}
+
+/* Features Section */
+.features {
+    padding: 20px 0;
+}
+
+.section-image-box {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.main-feature-img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.image-overlay-text {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.6);
+}
+
+.card {
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 15px;
+}
+
+.card-icon {
+    font-size: 24px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.card-blue { background-color: #e8f0fe; color: #1a446c; }
+.card-blue .card-icon { color: #1a73e8; }
+
+.card-green { background-color: #e6f7ed; color: #14532d; }
+.card-green .card-icon { color: #16a34a; }
+
+.card-purple { background-color: #f3e8ff; color: #581c87; }
+.card-purple .card-icon { color: #9333ea; }
+
+.card p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* More Than Just a Gym */
+.more-than-gym {
+    padding: 30px 0;
+}
+
+.action-img {
+    width: 100%;
+    border-radius: 16px;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.info-content h2 {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    border-left: 3px solid #000000;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.info-item h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    font-size: 13px;
+    color: #666666;
+}
+
+/* Testimonials */
+.testimonials {
+    padding: 30px 0;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+.testimonial-card {
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-info h4 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.user-info span {
+    font-size: 12px;
+    color: #666666;
+}
+
+.testimonial-card p {
+    font-size: 13.5px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.review-blue { background-color: #f0f4f8; }
+.review-green { background-color: #f4fbf7; }
+.review-purple { background-color: #faf5ff; }
+
+/* Stats Section */
+.stats {
+    background-color: #f8fafc;
+    padding: 30px 0;
+    border-top: 1px solid #edf2f7;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.stats-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.stat-box {
+    flex: 1 1 calc(50% - 10px);
+    text-align: center;
+    padding: 15px;
+}
+
+.stat-box h3 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #000000;
+    margin-bottom: 2px;
+}
+
+.stat-box p {
+    font-size: 12px;
+    color: #718096;
+}
+
+/* Registration Form */
+.registration {
+    padding: 40px 0;
+}
+
+.form-desc {
+    text-align: center;
+    font-size: 13.5px;
+    color: #4a5568;
+    margin-bottom: 30px;
+}
+
+.signup-form {
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #000000;
+}
+
+.btn-submit {
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.form-footer-notice {
+    font-size: 11px;
+    color: #718096;
+    text-align: center;
+}
+
+/* Footer */
+.main-footer {
+    background-color: #111827;
+    color: #9ca3af;
+    padding: 40px 0 20px 0;
+    font-size: 13.5px;
+}
+
+.footer-brand h2 {
+    color: #ffffff;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.footer-links {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-section {
+    margin-bottom: 25px;
+}
+
+.footer-section h3 {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+    color: #9ca3af;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #1f2937;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+.legal-links {
+    display: flex;
+    gap: 15px;
+}
+
+.legal-links a {
+    color: #6b7280;
+    text-decoration: none;
+}
